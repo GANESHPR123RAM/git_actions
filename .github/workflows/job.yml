@@ -1,5 +1,5 @@
 name: jobs test
-on: workflow_dispatch
+on: push
 
 
 # parallel jobs

@@ -1,8 +1,6 @@
 name: jobs test
 on: push
 
-
-
 jobs:
   validate-html:
     runs-on: ubuntu-latest

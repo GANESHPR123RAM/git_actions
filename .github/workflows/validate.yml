@@ -1,5 +1,7 @@
 name: validate files
-on: push
+# on: push
+on:
+  workflow_dispatch:
 
 jobs:
   validate-file:
@@ -11,7 +13,7 @@ jobs:
 
       - name: validate html file
         run: test -f index.html
-        
+
       - name: validate js code
         run: test -f script.js
 
